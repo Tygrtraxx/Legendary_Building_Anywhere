@@ -134,7 +134,7 @@ legendary_hunting_lodge_district = {
 ############################################################################################
 
 legendary_shrine_district_regular = {
-	primary_building = legendary_shrine
+	primary_building = legendary_shrine_regular
 	
 	#Islamic
 	background = {
@@ -180,7 +180,7 @@ legendary_shrine_district_regular = {
 }
 
 legendary_palace_district_regular = {
-	primary_building = legendary_palace
+	primary_building = legendary_palace_regular
 	
 	#East Asia
 	background = {
@@ -230,7 +230,7 @@ legendary_palace_district_regular = {
 }
 
 legendary_statue_district_regular = {
-	primary_building = legendary_statue
+	primary_building = legendary_statue_regular
 	
 	#Fallback
 	background = {
@@ -244,7 +244,7 @@ legendary_statue_district_regular = {
 }
 
 legendary_watchtower_district_regular = {
-	primary_building = legendary_watchtower
+	primary_building = legendary_watchtower_regular
 	
 	#East Asia
 	background = {
@@ -266,7 +266,7 @@ legendary_watchtower_district_regular = {
 }
 
 legendary_hunting_lodge_district_regular = {
-	primary_building = legendary_hunting_lodge
+	primary_building = legendary_hunting_lodge_regular
 	
 	#Fallback
 	background = {
