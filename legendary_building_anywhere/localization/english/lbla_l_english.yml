@@ -22,3 +22,15 @@
  setting_enable_direct_vassals_desc:0 "You can build legendary buildings in direct vassals land as long as they hold direct control over the county."
  setting_disable_direct_vassals:0 "Disabled (Default)"
  setting_disable_direct_vassals_desc:0 "You cannot build legendary buildings in direct vassals land. This is default and is considered more balanced."
+
+ legendary_shrine_district:0 "Legendary Shrine"
+ legendary_palace_district:0 "Legendary Palace"
+ legendary_statue_district:0 "Legendary Statue"
+ legendary_watchtower_district:0 "Legendary Watchtower"
+ legendary_hunting_lodge_district:0 "Legendary Hunting Lodge"
+
+ legendary_shrine_district_regular:0 "Legendary Shrine"
+ legendary_palace_district_regular:0 "Legendary Palace"
+ legendary_statue_district_regular:0 "Legendary Statue"
+ legendary_watchtower_district_regular:0 "Legendary Watchtower"
+ legendary_hunting_lodge_district_regular:0 "Legendary Hunting Lodge"
