@@ -1,0 +1,3 @@
+﻿lbla_legendary_district_slot = {
+    district_slot_add = 1
+}
