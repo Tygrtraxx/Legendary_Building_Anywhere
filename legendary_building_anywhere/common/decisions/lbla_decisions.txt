@@ -22,8 +22,43 @@ clear_ground_for_legendary_building = {
 			any_held_title = {
 				title_tier = barony
 
-                # Check and make sure the county does not already have a special building slot
+                ############################################################################
+                # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings in regular districts (Yes)
+                ############################################################################
+                trigger_if = {
+                    limit = {
+                        has_game_rule = enable_legendary_district_type_regular
+                    }
+
+
+                NOT = {
+                            any_built_regular_district = {
+                                any_built_buildings = {
+                                    OR = {
+                                        building_type = building_type:legendary_shrine_01
+                                        building_type = building_type:legendary_palace_01
+                                        building_type = building_type:legendary_statue_01
+                                        building_type = building_type:legendary_watchtower_01
+                                        building_type = building_type:legendary_hunting_lodge_01
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+
+                ############################################################################
+                # MOD:  Rule LBLA : Legendary Building District Type - Disable legendary buildings in regular districts (No)
+                ############################################################################
+                trigger_if = {
+                    limit = {
+                        has_game_rule = disable_legendary_district_type_regular
+                    }
+
+                 # Check and make sure the county does not already have a special building in the special district slot
 				title_province = { has_special_district_slot = no }
+
+                }
 
                 ############################################################################
                 # MOD:  Rule LBLA : Vassal Legendary Building Placement - Allow direct vassals (Yes)
