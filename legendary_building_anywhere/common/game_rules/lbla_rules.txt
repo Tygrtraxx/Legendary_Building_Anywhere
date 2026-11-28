@@ -31,3 +31,20 @@ allow_leased_counties = {
         flag = GG_can_change_rule
     }
 }
+
+allow_legendary_district_type_regular = {
+
+    categories = {
+        tweaks
+    }
+
+    default = disable_legendary_district_type_regular
+
+    disable_legendary_district_type_regular = {
+        flag = GG_can_change_rule
+    }
+
+    enable_legendary_district_type_regular = {
+        flag = GG_can_change_rule
+    }
+}
