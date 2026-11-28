@@ -30,6 +30,7 @@ clear_ground_for_legendary_building = {
                         has_game_rule = enable_legendary_building_district_type_regular
                     }
 
+                    # Check to make sure the county doesn't already have a legendary building in the regular district slot
                     title_province = {
                         NOT = {
                             any_built_regular_district = {
@@ -294,6 +295,7 @@ pick_legendary_barony_decision = {
                         has_game_rule = enable_legendary_building_district_type_regular
                     }
 
+                    # Check to make sure the county doesn't already have a legendary building in the regular district slot
                     title_province = {
                         NOT = {
                                 any_built_regular_district = {
@@ -354,6 +356,7 @@ pick_legendary_barony_decision = {
                 has_game_rule = enable_legendary_building_district_type_regular
             }
 
+            # Check to make sure the county doesn't already have a legendary building in the regular district slot
             title_province = {
                 NOT = {
                     any_built_regular_district = {
