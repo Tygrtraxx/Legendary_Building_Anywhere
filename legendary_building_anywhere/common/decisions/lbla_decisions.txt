@@ -23,11 +23,11 @@ clear_ground_for_legendary_building = {
 				title_tier = barony
 
                 ############################################################################
-                # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings in regular districts (Yes)
+                # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings only in regular districts
                 ############################################################################
                 trigger_if = {
                     limit = {
-                        has_game_rule = enable_legendary_district_type_regular
+                        has_game_rule = enable_legendary_building_district_type_regular
                     }
 
                 NOT = {
@@ -47,11 +47,11 @@ clear_ground_for_legendary_building = {
                 }
 
                 ############################################################################
-                # MOD:  Rule LBLA : Legendary Building District Type - Disable legendary buildings in regular districts (No)
+                # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
                 ############################################################################
                 trigger_if = {
                     limit = {
-                        has_game_rule = disable_legendary_district_type_regular
+                        has_game_rule = enable_legendary_building_district_type_special
                     }
 
                  # Check and make sure the county does not already have a special building in the special district slot
@@ -310,11 +310,11 @@ pick_legendary_barony_decision = {
                 }
 
                 ############################################################################
-                # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings in regular districts (Yes)
+                # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings only in regular districts
                 ############################################################################
                 trigger_if = {
                     limit = {
-                        has_game_rule = enable_legendary_district_type_regular
+                        has_game_rule = enable_legendary_building_district_type_regular
                     }
 
                 NOT = {
@@ -334,11 +334,11 @@ pick_legendary_barony_decision = {
                 }
 
                 ############################################################################
-                # MOD:  Rule LBLA : Legendary Building District Type - Disable legendary buildings in regular districts (No)
+                # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
                 ############################################################################
                 trigger_if = {
                     limit = {
-                        has_game_rule = disable_legendary_district_type_regular
+                        has_game_rule = enable_legendary_building_district_type_special
                     }
 
                  # Check and make sure the county does not already have a special building in the special district slot
