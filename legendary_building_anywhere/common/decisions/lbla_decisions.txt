@@ -36,11 +36,11 @@ clear_ground_for_legendary_building = {
                             any_built_regular_district = {
                                 any_district_building = {
                                     OR = {
-                                        building_type = building_type:legendary_shrine
-                                        building_type = building_type:legendary_palace
-                                        building_type = building_type:legendary_statue
-                                        building_type = building_type:legendary_watchtower
-                                        building_type = building_type:legendary_hunting_lodge
+                                        building_type = building_type:legendary_shrine_regular
+                                        building_type = building_type:legendary_palace_regular
+                                        building_type = building_type:legendary_statue_regular
+                                        building_type = building_type:legendary_watchtower_regular
+                                        building_type = building_type:legendary_hunting_lodge_regular
                                     }
                                 }
                             }
@@ -99,21 +99,21 @@ clear_ground_for_legendary_building = {
                 trigger_if = {
                     limit = {
 
-                    # Note: Both of these (1 and 2) are not needed here since it is already checked above because 
-                    # regardless of the first rule being enabled or disabled, one of the triggers will always run.
+                            # Note: Both of these (1 and 2) are not needed here since it is already checked above because 
+                            # regardless of the first rule being enabled or disabled, one of the triggers will always run.
 
-                    # Might be used for possible future debugging where users somehow bypass the first rule, so I will leave it commented out for now.
+                            # Might be used for possible future debugging where users somehow bypass the first rule, so I will leave it commented out for now.
 
-                    # 1. exists = this
-                    # 2. title_province = { has_special_district_slot = no }
-                            
-                    # If the "No" rule is active, then only allow the player to see non-leased eligible counties
-                    has_game_rule = disable_leased_counties
+                            # 1. exists = this
+                            # 2. title_province = { has_special_district_slot = no }
+                                    
+                            # If the "No" rule is active, then only allow the player to see non-leased eligible counties
+                            has_game_rule = disable_leased_counties
 
-                    }
+                        }
 
-                    # Check to make sure the county is not leased out
-                    is_leased_out = no
+                        # Check to make sure the county is not leased out
+                        is_leased_out = no
 
                     }
                 }
@@ -301,31 +301,31 @@ pick_legendary_barony_decision = {
                                 any_built_regular_district = {
                                     any_district_building = {
                                         OR = {
-                                            building_type = building_type:legendary_shrine
-                                            building_type = building_type:legendary_palace
-                                            building_type = building_type:legendary_statue
-                                            building_type = building_type:legendary_watchtower
-                                            building_type = building_type:legendary_hunting_lodge
+                                            building_type = building_type:legendary_shrine_regular
+                                            building_type = building_type:legendary_palace_regular
+                                            building_type = building_type:legendary_statue_regular
+                                            building_type = building_type:legendary_watchtower_regular
+                                            building_type = building_type:legendary_hunting_lodge_regular
                                         }
                                     }
                                 }
                             }
                         }
                     }
+
+                    ############################################################################
+                    # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
+                    ############################################################################
+                    trigger_if = {
+                        limit = {
+                            has_game_rule = enable_legendary_building_district_type_special
+                        }
+
+                    # Check and make sure the county does not already have a special building in the special district slot
+                    title_province = { has_special_district_slot = no }
                 }
 
-                ############################################################################
-                # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
-                ############################################################################
-                trigger_if = {
-                    limit = {
-                        has_game_rule = enable_legendary_building_district_type_special
-                    }
-
-                # Check and make sure the county does not already have a special building in the special district slot
-                title_province = { has_special_district_slot = no }
-
-                OR = {
+            OR = {
 
                     # Your own holdings
                     holder = scope:ruler
@@ -347,33 +347,32 @@ pick_legendary_barony_decision = {
                 # If the "No" rule is active, then only allow the player to pick their own eligible counties
                 has_game_rule = disable_direct_vassals
             }
-        }
-        ############################################################################
-        # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings only in regular districts
-        ############################################################################
-        trigger_if = {
-            limit = {
-                has_game_rule = enable_legendary_building_district_type_regular
-            }
 
-            # Check to make sure the county doesn't already have a legendary building in the regular district slot
-            title_province = {
-                NOT = {
-                    any_built_regular_district = {
-                        any_district_building = {
-                            OR = {
-                                building_type = building_type:legendary_shrine
-                                building_type = building_type:legendary_palace
-                                building_type = building_type:legendary_statue
-                                building_type = building_type:legendary_watchtower
-                                building_type = building_type:legendary_hunting_lodge
+            ############################################################################
+            # MOD:  Rule LBLA : Legendary Building District Type - Enable legendary buildings only in regular districts
+            ############################################################################
+            trigger_if = {
+                limit = {
+                    has_game_rule = enable_legendary_building_district_type_regular
+                }
+
+                # Check to make sure the county doesn't already have a legendary building in the regular district slot
+                title_province = {
+                    NOT = {
+                        any_built_regular_district = {
+                            any_district_building = {
+                                OR = {
+                                    building_type = building_type:legendary_shrine_regular
+                                    building_type = building_type:legendary_palace_regular
+                                    building_type = building_type:legendary_statue_regular
+                                    building_type = building_type:legendary_watchtower_regular
+                                    building_type = building_type:legendary_hunting_lodge_regular
+                                }
                             }
                         }
                     }
                 }
             }
-        }
-
         ############################################################################
         # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
         ############################################################################
@@ -411,6 +410,7 @@ pick_legendary_barony_decision = {
                 # Check to make sure the county is not leased out
                 is_leased_out = no
 
+                }
             }
         }
     }
@@ -433,6 +433,9 @@ pick_legendary_barony_decision = {
                                 has_game_rule = enable_legendary_building_district_type_regular
                             }
 
+                            # Add a modifier that still allows the building to be built in case all regular slots are full
+                            add_province_modifier = lbla_legendary_district_slot
+
                             # Add a regular district instead of a special district if the rule is enabled
                             add_regular_district = legendary_shrine_district_regular
                         }
@@ -450,6 +453,9 @@ pick_legendary_barony_decision = {
                             limit = {
                                 has_game_rule = enable_legendary_building_district_type_regular
                             }
+
+                            # Add a modifier that still allows the building to be built in case all regular slots are full
+                            add_province_modifier = lbla_legendary_district_slot
 
                             # Add a regular district instead of a special district if the rule is enabled
                             add_regular_district = legendary_palace_district_regular
@@ -469,6 +475,9 @@ pick_legendary_barony_decision = {
                                 has_game_rule = enable_legendary_building_district_type_regular
                             }
 
+                            # Add a modifier that still allows the building to be built in case all regular slots are full
+                            add_province_modifier = lbla_legendary_district_slot
+
                             # Add a regular district instead of a special district if the rule is enabled
                             add_regular_district = legendary_statue_district_regular
                         }
@@ -487,6 +496,9 @@ pick_legendary_barony_decision = {
                                 has_game_rule = enable_legendary_building_district_type_regular
                             }
 
+                            # Add a modifier that still allows the building to be built in case all regular slots are full
+                            add_province_modifier = lbla_legendary_district_slot
+
                             # Add a regular district instead of a special district if the rule is enabled
                             add_regular_district = legendary_watchtower_district_regular
                         }
@@ -504,6 +516,9 @@ pick_legendary_barony_decision = {
                             limit = {
                                 has_game_rule = enable_legendary_building_district_type_regular
                             }
+
+                            # Add a modifier that still allows the building to be built in case all regular slots are full
+                            add_province_modifier = lbla_legendary_district_slot
 
                             # Add a regular district instead of a special district if the rule is enabled
                             add_regular_district = legendary_hunting_lodge_district_regular
