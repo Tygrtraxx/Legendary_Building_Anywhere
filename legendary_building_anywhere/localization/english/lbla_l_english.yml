@@ -7,7 +7,7 @@
  setting_disable_leased_counties:0 "Disabled (Default)"
  setting_disable_leased_counties_desc:0 "You cannot build legendary buildings in leased counties. This is default and is considered more balanced."
 
- rule_legendary_building_district_type:0 "#B LBLA #! : #I Legendary Building District Type #! #bold #R EXPERIMENTAL RULE! #!#!"
+ rule_legendary_building_district_type:0 "#B LBLA #! : #I Legendary Building District Type #! #bold #R EXPERIMENTAL RULE #!#!"
  rule_legendary_building_district_type_desc:0 "Determines if legendary buildings are buildable in regular districts or special districts."
 
  setting_enable_legendary_building_district_type_regular:0 "#high Regular #!"
