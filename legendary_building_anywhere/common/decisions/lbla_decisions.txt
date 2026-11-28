@@ -114,7 +114,6 @@ clear_ground_for_legendary_building = {
                 }
 			}
 		}
-	}
 
 	widget = {
 		gui = "decision_view_widget_option_list_generic"
@@ -348,7 +347,6 @@ pick_legendary_barony_decision = {
 
                 # Your own holdings
                 holder = scope:ruler
-            }
 
             ############################################################################
             # MOD:  Rule LBLA : Leased Counties Legendary Building Placement - Allow leased counties (No)
