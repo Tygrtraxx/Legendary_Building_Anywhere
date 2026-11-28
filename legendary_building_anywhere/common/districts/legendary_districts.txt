@@ -38,6 +38,9 @@
 		reference = "gfx/interface/illustrations/holding_types/temple_generic_grass.dds"
 	}
 
+	############################################################################################
+	# MOD : Change the special district to regular so it can be built together with the special map buildings
+	############################################################################################
 	type = regular
 }
 
@@ -85,6 +88,9 @@ legendary_palace_district = {
 		reference = "gfx/interface/illustrations/event_scenes/throneroom_west.dds"
 	}
 
+	############################################################################################
+	# MOD : Change the special district to regular so it can be built together with the special map buildings
+	############################################################################################
 	type = regular
 }
 
@@ -96,6 +102,9 @@ legendary_statue_district = {
 		reference = "gfx/interface/illustrations/event_scenes/fp1_runestone.dds"
 	}
 
+	############################################################################################
+	# MOD : Change the special district to regular so it can be built together with the special map buildings
+	############################################################################################
 	type = regular
 }
 
@@ -115,6 +124,9 @@ legendary_watchtower_district = {
 		reference = "gfx/interface/illustrations/event_scenes/ep3_city_gate.dds"
 	}
 
+	############################################################################################
+	# MOD : Change the special district to regular so it can be built together with the special map buildings
+	############################################################################################
 	type = regular
 }
 
@@ -126,5 +138,8 @@ legendary_hunting_lodge_district = {
 		reference = "gfx/interface/illustrations/event_scenes/ep2_hunt_generic.dds"
 	}
 
+	############################################################################################
+	# MOD : Change the special district to regular so it can be built together with the special map buildings
+	############################################################################################
 	type = regular
 }
