@@ -7,6 +7,14 @@
  setting_disable_leased_counties:0 "Disabled (Default)"
  setting_disable_leased_counties_desc:0 "You cannot build legendary buildings in leased counties. This is default and is considered more balanced."
 
+ rule_allow_legendary_district_type_regular:0 "#B LBLA #! : #I Legendary Building District Type #! #bold #R WARNING: EXPERIMENTAL! #!#!"
+ rule_allow_legendary_district_type_regular_desc:0 "Determines if legendary buildings can be placed in regular districts."
+
+ setting_enable_legendary_district_type_regular:0 "#high Enabled #!"
+ setting_enable_legendary_district_type_regular_desc:0 "You can build legendary buildings in regular districts."
+ setting_disable_legendary_district_type_regular:0 "Disabled (Default)"
+ setting_disable_legendary_district_type_regular_desc:0 "Legendary buildings will remain only buildable in special districts. This is default and is considered more balanced."
+
  rule_allow_direct_vassals:0 "#B LBLA #! : #I Vassal Legendary Building Placement #!"
  rule_allow_direct_vassals_desc:0 "Determines if direct vassals to be eligible for legendary building placement."
 
