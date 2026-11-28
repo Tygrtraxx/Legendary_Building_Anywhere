@@ -434,7 +434,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_shrine_district
+                            add_regular_district = legendary_shrine_district_regular
                         }
                         else = {
 
@@ -452,7 +452,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_palace_district
+                            add_regular_district = legendary_palace_district_regular
                         }
                         else = {
 
@@ -470,7 +470,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_statue_district
+                            add_regular_district = legendary_statue_district_regular
                         }
                         else = {
 
@@ -488,7 +488,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_watchtower_district
+                            add_regular_district = legendary_watchtower_district_regular
                         }
                         else = {
 
@@ -506,7 +506,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_hunting_lodge_district
+                            add_regular_district = legendary_hunting_lodge_district_regular
                         }
                         else = {
 
