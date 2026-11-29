@@ -1,16 +1,66 @@
-﻿l_korean:
+﻿l_english:
+
+# Rule that allows or disallows legendary buildings to be built in leased counties
  rule_allow_leased_counties:0 "#B LBLA #! : #I Leased Counties Legendary Building Placement #!"
  rule_allow_leased_counties_desc:0 "Determines if leased counties are eligible for legendary building placement."
 
+# Settings to toggle the rule that allows or disables legendary buildings to be built in leased counties
  setting_enable_leased_counties:0 "#high Enabled #!"
  setting_enable_leased_counties_desc:0 "You can build legendary buildings in leased counties."
  setting_disable_leased_counties:0 "Disabled (Default)"
  setting_disable_leased_counties_desc:0 "You cannot build legendary buildings in leased counties. This is default and is considered more balanced."
 
+# Rule for the type of district in which legendary buildings can be built in
+ rule_legendary_building_district_type:0 "#B LBLA #! : #I Legendary Building District Type #! #bold #R EXPERIMENTAL RULE #!#!"
+ rule_legendary_building_district_type_desc:0 "Determines if legendary buildings are buildable in regular districts or special districts."
+
+# Settings to toggle the type of district that legendary buildings can be built in
+ setting_enable_legendary_building_district_type_regular:0 "#high Regular #!"
+ setting_enable_legendary_building_district_type_regular_desc:0 "You can build legendary buildings in regular districts instead of special districts."
+ setting_enable_legendary_building_district_type_special:0 "Special (Default)"
+ setting_enable_legendary_building_district_type_special_desc:0 "Legendary buildings will remain only buildable in special districts. This is default and is considered more balanced."
+
+# Rule that allows or disallows legendary buildings built in direct vassals
  rule_allow_direct_vassals:0 "#B LBLA #! : #I Vassal Legendary Building Placement #!"
  rule_allow_direct_vassals_desc:0 "Determines if direct vassals to be eligible for legendary building placement."
 
+# Settings to toggle the rule that allows or disables legendary buildings built in direct vassals
  setting_enable_direct_vassals:0 "#high Enabled #!"
  setting_enable_direct_vassals_desc:0 "You can build legendary buildings in direct vassals land as long as they hold direct control over the county."
  setting_disable_direct_vassals:0 "Disabled (Default)"
  setting_disable_direct_vassals_desc:0 "You cannot build legendary buildings in direct vassals land. This is default and is considered more balanced."
+
+# Custom effects for legendary buildings, it changes the titles to prevent them from showing the variable name in game
+ lbla_legendary_shrine_slot:0 "Shrine Construction Space"
+ lbla_legendary_palace_slot:0 "Palace Construction Space"
+ lbla_legendary_statue_slot:0 "Statue Construction Space"
+ lbla_legendary_watchtower_slot:0 "Watchtower Construction Space"
+ lbla_legendary_hunting_lodge_slot:0 "Hunting Lodge Construction Space"
+
+# Legendary building district names (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_shrine_district_regular:0 "Legendary Shrine"
+ legendary_palace_district_regular:0 "Legendary Palace"
+ legendary_statue_district_regular:0 "Legendary Statue"
+ legendary_watchtower_district_regular:0 "Legendary Watchtower"
+ legendary_hunting_lodge_district_regular:0 "Legendary Hunting Lodge"
+
+# Legendary building names (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_watchtower_regular:0 "Legendary Watchtower"
+ legendary_shrine_regular:0 "Legendary Shrine"
+ legendary_palace_regular:0 "Legendary Palace"
+ legendary_statue_regular:0 "Legendary Statue"
+ legendary_hunting_lodge_regular:0 "Legendary Hunting Lodge"
+
+ # Legendary building descriptions (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_shrine_regular_desc:0 "$building_type_legendary_shrine_desc$"
+ legendary_palace_regular_desc:0 "$building_type_legendary_palace_desc$"
+ legendary_statue_regular_desc:0 "$building_type_legendary_statue_desc$"
+ legendary_watchtower_regular_desc:0 "$building_type_legendary_watchtower_desc$"
+ legendary_hunting_lodge_regular_desc:0 "$building_type_legendary_hunting_lodge_desc$"
+
+# Legendary buildings flavor descriptions (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_shrine_district_regular_desc_flavor: "$legendary_shrine_desc$"
+ legendary_palace_district_regular_desc_flavor: "$legendary_palace_desc$"
+ legendary_statue_district_regular_desc_flavor: "$legendary_statue_desc$"
+ legendary_watchtower_district_regular_desc_flavor: "$legendary_watchtower_desc$"
+ legendary_hunting_lodge_district_regular_desc_flavor: "$legendary_hunting_lodge_desc$"
