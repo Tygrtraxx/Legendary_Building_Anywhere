@@ -434,7 +434,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a modifier that still allows the building to be built in case all regular slots are full
-                            add_province_modifier = lbla_legendary_district_slot
+                            add_province_modifier = lbla_legendary_shrine_slot
 
                         }
                         else = {
@@ -453,7 +453,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a modifier that still allows the building to be built in case all regular slots are full
-                            add_province_modifier = lbla_legendary_district_slot
+                            add_province_modifier = lbla_legendary_palace_slot
 
                         }
                         else = {
@@ -472,7 +472,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a modifier that still allows the building to be built in case all regular slots are full
-                            add_province_modifier = lbla_legendary_district_slot
+                            add_province_modifier = lbla_legendary_statue_slot
 
                         }
                         else = {
@@ -491,7 +491,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a modifier that still allows the building to be built in case all regular slots are full
-                            add_province_modifier = lbla_legendary_district_slot
+                            add_province_modifier = lbla_legendary_watchtower_slot
 
                         }
                         else = {
@@ -510,7 +510,7 @@ pick_legendary_barony_decision = {
                             }
 
                             # Add a modifier that still allows the building to be built in case all regular slots are full
-                            add_province_modifier = lbla_legendary_district_slot
+                            add_province_modifier = lbla_legendary_hunting_lodge_slot
 
                         }
                         else = {

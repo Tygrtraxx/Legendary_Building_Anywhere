@@ -37,8 +37,12 @@
  legendary_watchtower_district_regular:0 "Legendary Watchtower"
  legendary_hunting_lodge_district_regular:0 "Legendary Hunting Lodge"
 
-# Custom effect for legendary building district slot, change the title for it to prevent it from showing the variable name in game
- lbla_legendary_district_slot:0 "Legendary Construction Space"
+# Custom effects for legendary buildings, it changes the titles to prevent them from showing the variable name in game
+ lbla_legendary_shrine_slot:0 "Shrine Construction Space"
+ lbla_legendary_palace_slot:0 "Palace Construction Space"
+ lbla_legendary_statue_slot:0 "Statue Construction Space"
+ lbla_legendary_watchtower_slot:0 "Watchtower Construction Space"
+ lbla_legendary_hunting_lodge_slot:0 "Hunting Lodge Construction Space"
 
 # Legendary building names (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
  legendary_watchtower_regular:0 "Legendary Watchtower"

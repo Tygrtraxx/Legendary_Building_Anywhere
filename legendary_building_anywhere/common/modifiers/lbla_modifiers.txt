@@ -1,14 +1,29 @@
 ﻿############################################################################################
-# MOD : A modifier which is used to check if a county has the legendary district slot effect, 
+# MOD : Modifiers which are used to check if a county has the legendary building slot effect, 
 # so that only those counties can have legendary buildings built in them
 # 
 # It is essentially used to keep people from exploiting where they originally chose and building somewhere random where there's an open regular district slot
 #
-# The effect also adds an extra district slot just in case the county has no open regular district slots, 
-# so that the legendary building can be built in that county and not end up in the error log 
-# where it says "No valid district slot found for building"  
+# The effect also adds an extra regular district slot just in case the county has no open regular district slots  
 #
 ############################################################################################
-lbla_legendary_district_slot = {
+
+lbla_legendary_shrine_slot = {
+    district_slot_add = 1
+}
+
+lbla_legendary_palace_slot = {
+    district_slot_add = 1
+}
+
+lbla_legendary_statue_slot = {
+    district_slot_add = 1
+}
+
+lbla_legendary_watchtower_slot = {
+    district_slot_add = 1
+}
+
+lbla_legendary_hunting_lodge_slot = {
     district_slot_add = 1
 }
