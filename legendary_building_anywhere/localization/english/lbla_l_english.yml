@@ -30,19 +30,19 @@
  setting_disable_direct_vassals:0 "Disabled (Default)"
  setting_disable_direct_vassals_desc:0 "You cannot build legendary buildings in direct vassals land. This is default and is considered more balanced."
 
-# Legendary building district names (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_shrine_district_regular:0 "Legendary Shrine"
- legendary_palace_district_regular:0 "Legendary Palace"
- legendary_statue_district_regular:0 "Legendary Statue"
- legendary_watchtower_district_regular:0 "Legendary Watchtower"
- legendary_hunting_lodge_district_regular:0 "Legendary Hunting Lodge"
-
 # Custom effects for legendary buildings, it changes the titles to prevent them from showing the variable name in game
  lbla_legendary_shrine_slot:0 "Shrine Construction Space"
  lbla_legendary_palace_slot:0 "Palace Construction Space"
  lbla_legendary_statue_slot:0 "Statue Construction Space"
  lbla_legendary_watchtower_slot:0 "Watchtower Construction Space"
  lbla_legendary_hunting_lodge_slot:0 "Hunting Lodge Construction Space"
+
+# Legendary building district names (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_shrine_district_regular:0 "Legendary Shrine"
+ legendary_palace_district_regular:0 "Legendary Palace"
+ legendary_statue_district_regular:0 "Legendary Statue"
+ legendary_watchtower_district_regular:0 "Legendary Watchtower"
+ legendary_hunting_lodge_district_regular:0 "Legendary Hunting Lodge"
 
 # Legendary building names (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
  legendary_watchtower_regular:0 "Legendary Watchtower"
@@ -57,28 +57,6 @@
  legendary_statue_regular_desc:0 "$building_type_legendary_statue_desc$"
  legendary_watchtower_regular_desc:0 "$building_type_legendary_watchtower_desc$"
  legendary_hunting_lodge_regular_desc:0 "$building_type_legendary_hunting_lodge_desc$"
-
- # Legendary Shrine effects (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_shrine_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[piety_i]Monthly Piety: #P +0.15#!\n$BULLET_WITH_TAB$[religious_tax_i]Religious Tax: #P +5%#!\n$BULLET_WITH_TAB$[control_i]Control Baseline: #P +5#!\n$BULLET_WITH_TAB$[opinion_i]Popular Opinion: #P Increased#!\n$BULLET_WITH_TAB$Religious Tax per Piety Level: #P +10%#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Damage per Piety Level: #P +2%#!\n$BULLET_WITH_TAB$Grants the [GetTrait('pilgrim').GetName( GetNullCharacter )] Trait or experience"
-
- # Legendary Palace effects (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_palace_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[religious_tax_i]Religious Tax: #P +20%#!\n$BULLET_WITH_TAB$Textile Sell Price: #P Increased#!\n$BULLET_WITH_TAB$Textile Trade Good Deliveries increase County Prosperity Growth\n$BULLET_WITH_TAB$Grants the [GetTrait('lifestyle_reveler').GetName( GetNullCharacter )] Trait or experience"
-
- # Legendary Statue effects (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_statue_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[opinion_i]Popular Opinion: #P Greatly Increased#!\n$BULLET_WITH_TAB$[control_i]Control Baseline: #P +5#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Damage: #P +20#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Damage: #P +10%#!\n$BULLET_WITH_TAB$Grants the [GetTrait('august').GetName( GetNullCharacter )] Trait or #P 400#! Prestige"
-
- # Legendary Watchtower effects (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_watchtower_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[religious_tax_i]Religious Tax: #P +10%#!\n$BULLET_WITH_TAB$[supply_i]Supply Limit: #P +2000#!\n$BULLET_WITH_TAB$Hostile Raid Time: #P +35%#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Toughness: #P +10#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Toughness: #P +20%#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Damage: #P +10#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Damage: #P +20%#!\n$BULLET_WITH_TAB$[fort_level_i]Fort Level: #P +4#!\n$BULLET_WITH_TAB$[garrison_i]Garrison Size: #P +2#!\n$BULLET_WITH_TAB$[travel_danger_i]Travel Danger: #P -25#!\n$BULLET_WITH_TAB$Iron Sell Price: #P Increased#!\n$BULLET_WITH_TAB$Grants the [GetTrait('lifestyle_blademaster').GetName( GetNullCharacter )] Trait or experience"
-
- # Legendary Hunting Lodge effects (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_hunting_lodge_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[GetActivityType('activity_hunt').GetTextIcon][GetActivityType('activity_hunt').GetName] Success Chance: #P +20#!\n$BULLET_WITH_TAB$[religious_tax_i]Religious Tax: #P +20%#!\n$BULLET_WITH_TAB$[lifestyle_i]Hunter Lifestyle Experience Gain: #P +10%#!\n$BULLET_WITH_TAB$Unlocks Legendary Hunt Sightings\n$BULLET_WITH_TAB$Grants the [GetTrait('lifestyle_hunter').GetName( GetNullCharacter )] Trait or experience"
-
-# Legendary building district descriptions (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
- legendary_shrine_district_regular_desc: "$legendary_shrine_district_desc$"
- legendary_palace_district_regular_desc: "$legendary_palace_district_desc$"
- legendary_statue_district_regular_desc: "$legendary_statue_district_desc$"
- legendary_watchtower_district_regular_desc: "$legendary_watchtower_district_desc$"
- legendary_hunting_lodge_district_regular_desc: "$legendary_hunting_lodge_district_desc$"
 
 # Legendary buildings flavor descriptions (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
  legendary_shrine_district_regular_desc_flavor: "$legendary_shrine_desc$"
