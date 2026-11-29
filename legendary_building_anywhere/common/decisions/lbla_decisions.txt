@@ -373,21 +373,22 @@ pick_legendary_barony_decision = {
                     }
                 }
             }
-        ############################################################################
-        # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
-        ############################################################################
-        trigger_if = {
-            limit = {
-                has_game_rule = enable_legendary_building_district_type_special
+            ############################################################################
+            # MOD:  Rule LBLA : Legendary Building District Type - Keep legendary buildings only in special districts
+            ############################################################################
+            trigger_if = {
+                limit = {
+                    has_game_rule = enable_legendary_building_district_type_special
+                }
+
+                # Check and make sure the county does not already have a special building in the special district slot
+                title_province = { has_special_district_slot = no }
+
             }
 
-            # Check and make sure the county does not already have a special building in the special district slot
-            title_province = { has_special_district_slot = no }
-
+            # Your own holdings
+            holder = scope:ruler
         }
-
-        # Your own holdings
-        holder = scope:ruler
 
         ############################################################################
         # MOD:  Rule LBLA : Leased Counties Legendary Building Placement - Allow leased counties (No)
@@ -407,13 +408,13 @@ pick_legendary_barony_decision = {
                 has_game_rule = disable_leased_counties
             }
 
-                # Check to make sure the county is not leased out
-                is_leased_out = no
+            # Check to make sure the county is not leased out
+            is_leased_out = no
 
-                }
             }
         }
     }
+
     is_valid_showing_failures_only = { # Error suppressing
 		has_variable = clear_ground
     }
