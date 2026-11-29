@@ -176,6 +176,13 @@ legendary_shrine_district_regular = {
 	############################################################################################
 	# MOD : Change the special district to regular so it can be built together with the special map buildings
 	############################################################################################
+
+	# Checks if the custom modifier is present on the county so only the counties that have the legendary district slot effect can have legendary buildings built in them
+	# It is essentially used to keep people from exploiting where they originally chose and building somewhere random where there's an open regular district slot
+	can_construct_potential = {
+		has_province_modifier = lbla_legendary_district_slot
+	}
+
 	type = regular
 }
 
@@ -226,6 +233,13 @@ legendary_palace_district_regular = {
 	############################################################################################
 	# MOD : Change the special district to regular so it can be built together with the special map buildings
 	############################################################################################
+
+	# Checks if the custom modifier is present on the county so only the counties that have the legendary district slot effect can have legendary buildings built in them
+	# It is essentially used to keep people from exploiting where they originally chose and building somewhere random where there's an open regular district slot
+	can_construct_potential = {
+		has_province_modifier = lbla_legendary_district_slot
+	}
+
 	type = regular
 }
 
@@ -240,6 +254,13 @@ legendary_statue_district_regular = {
 	############################################################################################
 	# MOD : Change the special district to regular so it can be built together with the special map buildings
 	############################################################################################
+
+	# Checks if the custom modifier is present on the county so only the counties that have the legendary district slot effect can have legendary buildings built in them
+	# It is essentially used to keep people from exploiting where they originally chose and building somewhere random where there's an open regular district slot
+	can_construct_potential = {
+		has_province_modifier = lbla_legendary_district_slot
+	}
+
 	type = regular
 }
 
@@ -262,6 +283,13 @@ legendary_watchtower_district_regular = {
 	############################################################################################
 	# MOD : Change the special district to regular so it can be built together with the special map buildings
 	############################################################################################
+
+	# Checks if the custom modifier is present on the county so only the counties that have the legendary district slot effect can have legendary buildings built in them
+	# It is essentially used to keep people from exploiting where they originally chose and building somewhere random where there's an open regular district slot
+	can_construct_potential = {
+		has_province_modifier = lbla_legendary_district_slot
+	}
+
 	type = regular
 }
 
@@ -276,6 +304,13 @@ legendary_hunting_lodge_district_regular = {
 	############################################################################################
 	# MOD : Change the special district to regular so it can be built together with the special map buildings
 	############################################################################################
+
+	# Checks if the custom modifier is present on the county so only the counties that have the legendary district slot effect can have legendary buildings built in them
+	# It is essentially used to keep people from exploiting where they originally chose and building somewhere random where there's an open regular district slot
+	can_construct_potential = {
+		has_province_modifier = lbla_legendary_district_slot
+	}
+	
 	type = regular
 }
 
