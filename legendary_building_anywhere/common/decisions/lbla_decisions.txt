@@ -436,8 +436,6 @@ pick_legendary_barony_decision = {
                             # Add a modifier that still allows the building to be built in case all regular slots are full
                             add_province_modifier = lbla_legendary_district_slot
 
-                            # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_shrine_district_regular
                         }
                         else = {
 
@@ -457,8 +455,6 @@ pick_legendary_barony_decision = {
                             # Add a modifier that still allows the building to be built in case all regular slots are full
                             add_province_modifier = lbla_legendary_district_slot
 
-                            # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_palace_district_regular
                         }
                         else = {
 
@@ -478,8 +474,6 @@ pick_legendary_barony_decision = {
                             # Add a modifier that still allows the building to be built in case all regular slots are full
                             add_province_modifier = lbla_legendary_district_slot
 
-                            # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_statue_district_regular
                         }
                         else = {
 
@@ -499,8 +493,6 @@ pick_legendary_barony_decision = {
                             # Add a modifier that still allows the building to be built in case all regular slots are full
                             add_province_modifier = lbla_legendary_district_slot
 
-                            # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_watchtower_district_regular
                         }
                         else = {
 
@@ -520,8 +512,6 @@ pick_legendary_barony_decision = {
                             # Add a modifier that still allows the building to be built in case all regular slots are full
                             add_province_modifier = lbla_legendary_district_slot
 
-                            # Add a regular district instead of a special district if the rule is enabled
-                            add_regular_district = legendary_hunting_lodge_district_regular
                         }
                         else = {
 
