@@ -51,6 +51,13 @@
  legendary_statue_regular:0 "Legendary Statue"
  legendary_hunting_lodge_regular:0 "Legendary Hunting Lodge"
 
+ # Legendary building descriptions (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_shrine_regular_desc:0 "$building_type_legendary_shrine_desc$"
+ legendary_palace_regular_desc:0 "$building_type_legendary_palace_desc$"
+ legendary_statue_regular_desc:0 "$building_type_legendary_statue_desc$"
+ legendary_watchtower_regular_desc:0 "$building_type_legendary_watchtower_desc$"
+ legendary_hunting_lodge_regular_desc:0 "$building_type_legendary_hunting_lodge_desc$"
+
  # Legendary Shrine effects (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
  legendary_shrine_district_desc: "$DISTRICT_FOCUS_HEADING$$BULLET_WITH_TAB$[piety_i]Monthly Piety: #P +0.15#!\n$BULLET_WITH_TAB$[religious_tax_i]Religious Tax: #P +5%#!\n$BULLET_WITH_TAB$[control_i]Control Baseline: #P +5#!\n$BULLET_WITH_TAB$[opinion_i]Popular Opinion: #P Increased#!\n$BULLET_WITH_TAB$Religious Tax per Piety Level: #P +10%#!\n$BULLET_WITH_TAB$Stationed Men-at-Arms Damage per Piety Level: #P +2%#!\n$BULLET_WITH_TAB$Grants the [GetTrait('pilgrim').GetName( GetNullCharacter )] Trait or experience"
 
@@ -72,3 +79,10 @@
  legendary_statue_district_regular_desc: "$legendary_statue_district_desc$"
  legendary_watchtower_district_regular_desc: "$legendary_watchtower_district_desc$"
  legendary_hunting_lodge_district_regular_desc: "$legendary_hunting_lodge_district_desc$"
+
+# Legendary buildings flavor descriptions (Required because the legendary buildings can be built in regular districts instead of special districts depending on the rule)
+ legendary_shrine_district_regular_desc_flavor: "$legendary_shrine_desc$"
+ legendary_palace_district_regular_desc_flavor: "$legendary_palace_desc$"
+ legendary_statue_district_regular_desc_flavor: "$legendary_statue_desc$"
+ legendary_watchtower_district_regular_desc_flavor: "$legendary_watchtower_desc$"
+ legendary_hunting_lodge_district_regular_desc_flavor: "$legendary_hunting_lodge_desc$"
